@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "life-progress-bar"
+version = "0.1.0"
+description = "一个命令行工具,用进度条可视化你的人生进度"
+authors = ["PerryLink <novelnexusai@outlook.com>"]
+license = "MIT"
+readme = "README.md"
+homepage = "https://github.com/PerryLink/life-progress-bar"
+repository = "https://github.com/PerryLink/life-progress-bar"
+keywords = ["cli", "progress-bar", "life", "motivation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+click = "^8.1.0"
+rich = "^13.0.0"
+
+[tool.poetry.scripts]
+life-progress-bar = "life_progress_bar.cli:main"
+lpb = "life_progress_bar.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
