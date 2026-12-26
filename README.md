@@ -2,7 +2,7 @@
 
 > Visualize the passage of time and make every day count
 
-[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Poetry](https://img.shields.io/badge/poetry-managed-blue.svg)](https://python-poetry.org/)
 
@@ -21,7 +21,7 @@ A minimalist command-line tool that displays your life progress as a visual prog
 ### Installation
 
 ```bash
-pip install life-progress-bar
+pip install git+https://github.com/PerryLink/life-progress-bar.git
 ```
 
 ### Usage
@@ -95,7 +95,7 @@ life-progress-bar/
 
 ## 🛠️ Tech Stack
 
-- **Python 3.8+** - Core language
+- **Python 3.10+** - Core language
 - **Click** - CLI framework for elegant command-line interfaces
 - **Rich** - Terminal formatting and beautiful progress bars
 - **Poetry** - Dependency management and packaging
@@ -138,7 +138,7 @@ This project was inspired by the lack of awareness about the passage of time. Wh
 
 > 用可视化的方式感知时间流逝,让每一天都更有意义
 
-[![Python 版本](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python 版本](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![许可证](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Poetry](https://img.shields.io/badge/poetry-managed-blue.svg)](https://python-poetry.org/)
 
@@ -157,7 +157,7 @@ This project was inspired by the lack of awareness about the passage of time. Wh
 ### 安装
 
 ```bash
-pip install life-progress-bar
+pip install git+https://github.com/PerryLink/life-progress-bar.git
 ```
 
 ### 使用
@@ -216,7 +216,7 @@ life-progress-bar/
 
 ## 🛠️ 技术栈
 
-- **Python 3.8+** - 核心语言
+- **Python 3.10+** - 核心语言
 - **Click** - CLI框架,提供优雅的命令行接口
 - **Rich** - 终端格式化和精美的进度条
 - **Poetry** - 依赖管理和打包工具

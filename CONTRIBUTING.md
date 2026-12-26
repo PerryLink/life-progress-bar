@@ -23,7 +23,7 @@ If you encounter any bugs or have feature requests, please:
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.10 or higher
 - Poetry (for dependency management)
 
 ### Setup Steps
@@ -159,7 +159,7 @@ Thank you for contributing to Life Progress Bar! 🎉
 
 ### 前置要求
 
-- Python 3.8 或更高版本
+- Python 3.10 或更高版本
 - Poetry (依赖管理工具)
 
 ### 搭建步骤
